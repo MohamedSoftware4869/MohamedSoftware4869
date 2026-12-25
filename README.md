@@ -1,31 +1,21 @@
 # Hi, I'm Mohamed Emad 👋
 
-Student strengthening my programming fundamentals and logical thinking through **CS50x**. I'm passionate about software and the world behind it.
+Indie Android developer from Egypt building **NeeTube – Mindfulvideo**, an app for intentional, distraction-free video watching — calm sections, planned watch sessions with total time, pinned favorite channels, AI-assisted search, and resume-from-history playback.
 
-## 🎯 Goals
-- Build a strong programming foundation
-- Specialize in **Android app development** and **Android app security**
-- Pursue a master's degree in South Korea 🇰🇷
+## What I'm building
+- **NeeTube** (Kotlin, Jetpack Compose, Firebase Analytics/Crashlytics, Cloudflare Workers backend for API-key protection, server-side subscription/search verification, and Gemini rate limiting)
+  - Shipped to Google Play closed testing with 12 testers; production launch in progress
+  - Features shaped by real tester feedback: planned sessions, My Subscriptions, resume playback
 
-## 📚 Currently Learning
-- **CS50x 2026** (Week 4 , memory), programming in **C**
-- Working on **Debian 13 (GNOME)**
-- Git & GitHub, step by step
+## Background
+- Finished CS50 week 4, strengthening programming fundamentals and logical thinking
+- Studied Python in 2024 and built small text-based projects
+- Knowledge of networking fundamentals, digital systems, and computer hardware/software
+- Practical Android tooling: Android Studio, Logcat, APK/AAB handling, Play Console releases
+- Currently deepening Kotlin by building projects — understand the concept, then apply it
 
-## 🔜 Up Next
-- Android Basics with Compose
-- Command line course
-- Android security fundamentals
+## Direction
+Android app development first, then Android app security. Preparing for undergraduate computer science study in South Korea (GKS).
 
-## 🛠️ Tech & Tools
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-**Learning next:**
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-
-## 📌 Notes
-This profile is a learning journey, updated as I progress.
+## Tech
+Kotlin · Jetpack Compose · Firebase · Cloudflare Workers · Git & GitHub · Debian Linux · Python · C (CS50)
