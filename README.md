@@ -14,4 +14,4 @@
 </div>
 
 ### 🌱 Focus
-Long-term goal: a master's degree in South Korea.
+Long-term goal: a master's degree in China.
